@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches AppColors.splashBackground so the native launch frame and the
+         Flutter splash read as one continuous surface. -->
+    <color name="launch_background">#131720</color>
+</resources>
